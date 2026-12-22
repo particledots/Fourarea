@@ -6,7 +6,7 @@ and shifting soundscapes. Inspired by the Nonlinearcircuits FOURIER. It is not a
 artwork, and is not affiliated with Nonlinearcircuits. The module's published build guide was used to understand how it
 behaves.
 
-Status: **version 0.1.0 (milestone 1), built and checked; not yet tested in Logic.**
+Status: **version 0.1.0 (milestone 1), built, every automatic check green; not yet tested in Logic.**
 
 ## How it makes its sound
 
@@ -78,7 +78,7 @@ first load.
 | Preset | What it is |
 |---|---|
 | Init | Every control at its default |
-| Slow Steps | The slow clock: hold a note, the steps play there and back |
+| Slow Steps | The slow clock: hold a note, the steps play as a pattern that starts again on every bar (in 4/4 a bar is exactly the 16 steps, so its Ping-pong only turns round in longer bars or with Reset Off) |
 | Breathing Drone | **Drone**: sounds at once and keeps sounding; every harmonic wanders |
 | Hollow Organ | Only the odd harmonics, still |
 | Glass Shift | High harmonics, wandering; slow to start |

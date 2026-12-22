@@ -50,7 +50,7 @@ namespace presets
 
         switch (i)
         {
-            case 1:   // Slow Steps: the slow clock. Hold a note: the 16 steps play as a pattern, there and back.
+            case 1:   // Slow Steps: the slow clock. Hold a note: the 16 steps play as a pattern, again on every bar.
                 harmonics ({ 60, 0, 45, 0, -30, 0, 0 }, { 0, -35, 0, 0, 40, 0, 0, 20 }, 0b0010110, 0b00101010);
                 p.clockMode = ClockSlow; p.stepLength = kStepSixteenth; p.toPitch = 12.0f; p.toFilter = 1.2f;
                 p.ch[0].reset = ResetBar; p.ch[0].direction = DirPingPong;
