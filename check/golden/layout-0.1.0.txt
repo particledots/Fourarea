@@ -1,0 +1,66 @@
+0 s1 v1 | Sine 1 | range -1.0000..1.0000 step 0.0000 skew 1.0000 | default 0.7500
+1 s2 v1 | Sine 2 | range -1.0000..1.0000 step 0.0000 skew 1.0000 | default 0.4000
+2 s3 v1 | Sine 3 | range -1.0000..1.0000 step 0.0000 skew 1.0000 | default -0.2500
+3 s4 v1 | Sine 4 | range -1.0000..1.0000 step 0.0000 skew 1.0000 | default 0.0000
+4 s5 v1 | Sine 5 | range -1.0000..1.0000 step 0.0000 skew 1.0000 | default 0.2000
+5 s6 v1 | Sine 6 | range -1.0000..1.0000 step 0.0000 skew 1.0000 | default 0.0000
+6 s7 v1 | Sine 7 | range -1.0000..1.0000 step 0.0000 skew 1.0000 | default 0.1000
+7 c1 v1 | Cosine 1 | range -1.0000..1.0000 step 0.0000 skew 1.0000 | default 0.0000
+8 c2 v1 | Cosine 2 | range -1.0000..1.0000 step 0.0000 skew 1.0000 | default 0.3000
+9 c3 v1 | Cosine 3 | range -1.0000..1.0000 step 0.0000 skew 1.0000 | default 0.0000
+10 c4 v1 | Cosine 4 | range -1.0000..1.0000 step 0.0000 skew 1.0000 | default -0.2000
+11 c5 v1 | Cosine 5 | range -1.0000..1.0000 step 0.0000 skew 1.0000 | default 0.0000
+12 c6 v1 | Cosine 6 | range -1.0000..1.0000 step 0.0000 skew 1.0000 | default 0.1500
+13 c7 v1 | Cosine 7 | range -1.0000..1.0000 step 0.0000 skew 1.0000 | default 0.0000
+14 c8 v1 | Cosine 8 | range -1.0000..1.0000 step 0.0000 skew 1.0000 | default 0.0000
+15 driftS1 v1 | Sine 1 drifts | range 0.0000..1.0000 step 1.0000 skew 1.0000 | default 0.0000 | switch
+16 driftS2 v1 | Sine 2 drifts | range 0.0000..1.0000 step 1.0000 skew 1.0000 | default 1.0000 | switch
+17 driftS3 v1 | Sine 3 drifts | range 0.0000..1.0000 step 1.0000 skew 1.0000 | default 1.0000 | switch
+18 driftS4 v1 | Sine 4 drifts | range 0.0000..1.0000 step 1.0000 skew 1.0000 | default 0.0000 | switch
+19 driftS5 v1 | Sine 5 drifts | range 0.0000..1.0000 step 1.0000 skew 1.0000 | default 1.0000 | switch
+20 driftS6 v1 | Sine 6 drifts | range 0.0000..1.0000 step 1.0000 skew 1.0000 | default 0.0000 | switch
+21 driftS7 v1 | Sine 7 drifts | range 0.0000..1.0000 step 1.0000 skew 1.0000 | default 0.0000 | switch
+22 driftC1 v1 | Cosine 1 drifts | range 0.0000..1.0000 step 1.0000 skew 1.0000 | default 0.0000 | switch
+23 driftC2 v1 | Cosine 2 drifts | range 0.0000..1.0000 step 1.0000 skew 1.0000 | default 1.0000 | switch
+24 driftC3 v1 | Cosine 3 drifts | range 0.0000..1.0000 step 1.0000 skew 1.0000 | default 0.0000 | switch
+25 driftC4 v1 | Cosine 4 drifts | range 0.0000..1.0000 step 1.0000 skew 1.0000 | default 1.0000 | switch
+26 driftC5 v1 | Cosine 5 drifts | range 0.0000..1.0000 step 1.0000 skew 1.0000 | default 0.0000 | switch
+27 driftC6 v1 | Cosine 6 drifts | range 0.0000..1.0000 step 1.0000 skew 1.0000 | default 1.0000 | switch
+28 driftC7 v1 | Cosine 7 drifts | range 0.0000..1.0000 step 1.0000 skew 1.0000 | default 0.0000 | switch
+29 driftC8 v1 | Cosine 8 drifts | range 0.0000..1.0000 step 1.0000 skew 1.0000 | default 0.0000 | switch
+30 driftAmount v1 | Drift amount | range 0.0000..1.0000 step 0.0000 skew 1.0000 | default 0.2500
+31 driftRate v1 | Drift rate | range 0.0050..5.0000 step 0.0000 skew 0.2137 | default 0.1000
+32 driftSpread v1 | Drift spread | range 0.0000..1.0000 step 0.0000 skew 1.0000 | default 0.6000
+33 driftShape v1 | Drift shape | range 0.0000..1.0000 step 1.0000 skew 1.0000 | default 0.0000 | choices Sine;Wander
+34 level1 v1 | Channel 1 level | range 0.0000..1.0000 step 0.0000 skew 1.0000 | default 0.8000
+35 reset1 v1 | Channel 1 reset | range 0.0000..4.0000 step 1.0000 skew 1.0000 | default 0.0000 | choices Off;Note;Beat;Bar;Osc
+36 direction1 v1 | Channel 1 direction | range 0.0000..3.0000 step 1.0000 skew 1.0000 | default 0.0000 | choices Forward;Backward;Ping-pong;Osc
+37 ratio1 v1 | Channel 1 ratio | range 0.2500..8.0000 step 0.0000 skew 0.3799 | default 1.5000
+38 level2 v1 | Channel 2 level | range 0.0000..1.0000 step 0.0000 skew 1.0000 | default 0.5500
+39 clock2 v1 | Channel 2 clock | range 0.0000..5.0000 step 1.0000 skew 1.0000 | default 0.0000 | choices 1/2 of 1;Same as 1;3/4 of 1;2/3 of 1;1/3 of 1;1/4 of 1
+40 reset2 v1 | Channel 2 reset | range 0.0000..4.0000 step 1.0000 skew 1.0000 | default 0.0000 | choices Off;Note;Beat;Bar;Osc
+41 direction2 v1 | Channel 2 direction | range 0.0000..3.0000 step 1.0000 skew 1.0000 | default 0.0000 | choices Forward;Backward;Ping-pong;Osc
+42 ratio2 v1 | Channel 2 ratio | range 0.2500..8.0000 step 0.0000 skew 0.3799 | default 1.5000
+43 coarse v1 | Coarse | range -48.0000..48.0000 step 0.0000 skew 1.0000 | default 0.0000
+44 fine v1 | Fine | range -1.0000..1.0000 step 0.0000 skew 1.0000 | default 0.0000
+45 pitchSnap v1 | Pitch Snap | range 0.0000..2.0000 step 1.0000 skew 1.0000 | default 0.0000 | choices Off;Semitones;Steps
+46 pitchScale v1 | Pitch Scale | range 0.0000..28.0000 step 1.0000 skew 1.0000 | default 0.0000 | choices Off;Major (Ionian);Dorian;Phrygian;Lydian;Mixolydian;Aeolian (Natural Minor);Locrian;Harmonic Minor;Melodic Minor;Harmonic Major;Hungarian Minor;Phrygian Dominant;Double Harmonic (Byzantine);Neapolitan Minor;Neapolitan Major;Enigmatic;Major Pentatonic;Minor Pentatonic;Blues;Hirajoshi;In Sen;Kumoi;Iwato;Whole Tone;Octatonic (Whole-Half);Octatonic (Half-Whole);Prometheus;Chromatic
+47 pitchKey v1 | Key | range 0.0000..11.0000 step 1.0000 skew 1.0000 | default 0.0000 | choices C;C#;D;D#;E;F;F#;G;G#;A;A#;B
+48 clockMode v1 | Clock | range 0.0000..1.0000 step 1.0000 skew 1.0000 | default 0.0000 | choices Note;Slow
+49 stepLength v1 | Each step | range 0.0000..13.0000 step 1.0000 skew 1.0000 | default 11.0000 | choices 4 bars;2 bars;1 bar;1/2;1/4 dot;1/4;1/8 dot;1/4 trip;1/8;1/16 dot;1/8 trip;1/16;1/16 trip;1/32
+50 toPitch v1 | Pattern to pitch | range -24.0000..24.0000 step 0.0000 skew 1.0000 | default 12.0000
+51 toFilter v1 | Pattern to filter | range -4.0000..4.0000 step 0.0000 skew 1.0000 | default 1.2000
+52 cutoff v1 | Cutoff | range 0.0000..1.0000 step 0.0000 skew 1.0000 | default 0.6000
+53 resonance v1 | Resonance | range 0.0000..1.0000 step 0.0000 skew 1.0000 | default 0.2000
+54 filterEnv v1 | Filter envelope | range -6.0000..6.0000 step 0.0000 skew 1.0000 | default 1.2000
+55 filterKeys v1 | Filter keys | range 0.0000..1.0000 step 0.0000 skew 1.0000 | default 0.5000
+56 envAttack v1 | Attack | range 0.0000..1.0000 step 0.0000 skew 1.0000 | default 0.2300
+57 envDecay v1 | Decay | range 0.0000..1.0000 step 0.0000 skew 1.0000 | default 0.5500
+58 envSustain v1 | Sustain | range 0.0000..1.0000 step 0.0000 skew 1.0000 | default 0.7000
+59 envRelease v1 | Release | range 0.0000..1.0000 step 0.0000 skew 1.0000 | default 0.6200
+60 velocity v1 | Velocity | range 0.0000..1.0000 step 0.0000 skew 1.0000 | default 0.5000
+61 ampMode v1 | Amp | range 0.0000..1.0000 step 1.0000 skew 1.0000 | default 0.0000 | choices Env;Drone
+62 voices v1 | Voices | range 0.0000..7.0000 step 1.0000 skew 1.0000 | default 3.0000 | choices Mono;2;3;4;5;6;7;8
+63 glide v1 | Glide | range 0.0000..1.0000 step 0.0000 skew 1.0000 | default 0.0000
+64 volume v1 | Volume | range 0.0000..1.0000 step 0.0000 skew 1.0000 | default 0.6000
+65 quality v1 | Quality | range 0.0000..2.0000 step 1.0000 skew 1.0000 | default 1.0000 | choices 2x;4x;8x
