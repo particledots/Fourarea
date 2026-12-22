@@ -6,7 +6,7 @@ and shifting soundscapes. Inspired by the Nonlinearcircuits FOURIER. It is not a
 artwork, and is not affiliated with Nonlinearcircuits. The module's published build guide was used to understand how it
 behaves.
 
-Status: **version 0.1.0 (milestone 1), built, every automatic check green; not yet tested in Logic.**
+Status: **finished (version 0.1.0).** Tested in Logic on both Macs: works.
 
 ## How it makes its sound
 
@@ -194,8 +194,8 @@ Every push runs the **Build Fourarea** workflow (GitHub Actions). Nothing is com
 
 ## Plan
 
-1. **Milestone 1 (0.1.0)**: everything above, with the complete control list and the factory presets. No further
-   milestone is planned.
+1. **Milestone 1 (0.1.0)**: everything above, with the complete control list and the factory presets. Tested on both
+   Macs: works. No further milestone is planned.
 
 ## Later (ideas, not built unless asked)
 
@@ -209,4 +209,13 @@ Every push runs the **Build Fourarea** workflow (GitHub Actions). Nothing is com
 
 ## Test results
 
-Not yet tested in Logic.
+**0.1.0, 2026-12-22: works.** Tested in Logic on both Macs (M4 Mac mini, macOS Tahoe, Logic Pro 11.2.2; Intel Mac, macOS
+12.7.8, Logic Pro 10.7.8), build of commit de767fe (Actions run 51150331959). Reported: "everything works, both Macs,
+sounds fantastic". The test list was:
+
+1. Install, loading, the first note and a four-note chord.
+2. Turning harmonic knobs quickly on a held note.
+3. The slow clock with Logic playing (Slow Steps).
+4. Breathing Drone, and back to Init.
+5. Every other preset.
+6. Zoom 150%, save, close and reopen.
